@@ -241,8 +241,6 @@ policy.WithOrigins("https://localhost:4200/").WithHeaders().WithMethods();
 2. Activar CORS en la aplicación
    app.UseCors("myPolicy");
 
-```
-
 </details>
 
 <details>
@@ -273,6 +271,7 @@ ng g c components/invoiceList
 ng g c components/invoiceAddEdit
 
 ```
+
 </details>
 
 <details>
