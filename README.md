@@ -278,7 +278,6 @@ ng g c components/invoiceAddEdit
 <summary>Ver Crear reposotorio en GitHub</summary>
 
 ```
-
 git init
 git add README.md
 git commit -m "first commit"
@@ -303,4 +302,3 @@ git push
 ```
 
 </details>
-```
