@@ -12,9 +12,9 @@
 
 <summary>Ver Desarrollo FrontEnd:</summary>
 
--![ClienComponet](Images/ClienComponet.png)
-\-![ProductComponet](Images/ProductComponet.png)
-\-![InvoiceComponet](Images/InvoiceComponet.png)
+\-![ClienComponet](AngularInvoce/Images/ClienComponet.png)
+\-![ProductComponet](AngularInvoce/Images/ProductComponet.png)
+\-![InvoiceComponet](AngularInvoce/Images/InvoiceComponet.png)
 
 ```
 Crear aplicación en angular
@@ -123,15 +123,15 @@ Angular\AngularInvoce
 
 <summary>Ver Desarrollo FrontEnd:</summary>
 
--![ClienComponet](Images/ClienComponet.png)
-\-![ProductComponet](Images/ProductComponet.png)
-\-![InvoiceComponet](Images/InvoiceComponet.png)
+-![ClienComponet](AngularInvoce/Images/ClienComponet.png)
+\-![ProductComponet](AngularInvoce/Images/ProductComponet.png)
+\-![InvoiceComponet](AngularInvoce/Images/InvoiceComponet.png)
 
 <summary>Ver Desarrollo FrontEnd:</summary>
 
--![ClienComponet](Images/ClienComponet.png)
-\-![ProductComponet](Images/ProductComponet.png)
-\-![InvoiceComponet](Images/InvoiceComponet.png)
+-![ClienComponet](AngularInvoce/Images/ClienComponet.png)
+\-![ProductComponet](AngularInvoce/Images/ProductComponet.png)
+\-![InvoiceComponet](AngularInvoce/Images/InvoiceComponet.png)
 
 | Elemento              | Responsabilidad                                                    |
 | --------------------- | ------------------------------------------------------------------ |
@@ -284,7 +284,7 @@ app.UseCors("myPolicy");
 <details>
 <summary>Ver Crear-servicios - components- Interfaces</summary>
 
--![IntserCompt](Images/IntserCompt.png)
+-![IntserCompt](AngularInvoce/Images/IntserCompt.png)
 
 ```
  E:\Angular\AngularInvoce>
