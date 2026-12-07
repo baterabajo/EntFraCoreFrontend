@@ -13,8 +13,8 @@
 <summary>Ver Desarrollo FrontEnd:</summary>
 
 -![ClienComponet](Images/ClienComponet.png)
--![ProductComponet](Images/ProductComponet.png)
--![InvoiceComponet](Images/InvoiceComponet.png)
+\-![ProductComponet](Images/ProductComponet.png)
+\-![InvoiceComponet](Images/InvoiceComponet.png)
 
 ```
 Crear aplicación en angular
@@ -32,6 +32,7 @@ Editar Empleado
 Eliminar empleado
 
 ```
+
 </details>
 
 <details>
@@ -48,7 +49,7 @@ Eliminar empleado
 <details>
 
 <summary>Ver comandos Angular </summary>
--Camandos node js 
+-Camandos node js
 
 ```
 -ng version
@@ -75,15 +76,15 @@ ng generate environments
 	ng g environment
 ng g i interfaces/clients
 ng g i interfaces/products
-ng g s services/clientsService 
-ng g s services/ProductService 
+ng g s services/clientsService
+ng g s services/ProductService
 ng g s services/invocetService
 ng g c components/myToolBar
 ng g c components/clientAddEdit
-ng g c components/productAddEdit   
-ng g c components/productList   
+ng g c components/productAddEdit
+ng g c components/productList
 ng g c components/invoiceList
-ng g c components/invoiceAddEdit 	
+ng g c components/invoiceAddEdit
 
 ```
 
@@ -123,22 +124,21 @@ Angular\AngularInvoce
 <summary>Ver Desarrollo FrontEnd:</summary>
 
 -![ClienComponet](Images/ClienComponet.png)
--![ProductComponet](Images/ProductComponet.png)
--![InvoiceComponet](Images/InvoiceComponet.png)
+\-![ProductComponet](Images/ProductComponet.png)
+\-![InvoiceComponet](Images/InvoiceComponet.png)
 
 <summary>Ver Desarrollo FrontEnd:</summary>
 
 -![ClienComponet](Images/ClienComponet.png)
--![ProductComponet](Images/ProductComponet.png)
--![InvoiceComponet](Images/InvoiceComponet.png)
+\-![ProductComponet](Images/ProductComponet.png)
+\-![InvoiceComponet](Images/InvoiceComponet.png)
 
-
-| Elemento | Responsabilidad |
-|---|---|
-| DTO | Transportar información entre el cliente y la API. |
-| JSON | Formato de intercambio de información entre Angular y .NET. |
+| Elemento              | Responsabilidad                                                    |
+| --------------------- | ------------------------------------------------------------------ |
+| DTO                   | Transportar información entre el cliente y la API.                 |
+| JSON                  | Formato de intercambio de información entre Angular y .NET.        |
 | Entity Framework Core | Acceder, consultar, modificar y guardar datos en la base de datos. |
-| Entidad `TbInvoce` | Representar la factura y su estructura en la base de datos. |
+| Entidad `TbInvoce`    | Representar la factura y su estructura en la base de datos.        |
 
 </details>
 
@@ -173,13 +173,14 @@ npm list @angular/material
 ── @angular/material@22.3.0
 
 ```
+
 </details>
 
 <details>
 
 <summary>Craer Entornos Desarrollo y Produccion angular.json - app.routes.ts- app.ts</summary>
 
--Genera la carpeta src/environments/ y configura las sustituciones de archivos en 
+-Genera la carpeta src/environments/ y configura las sustituciones de archivos en
 
 ```
 -ng generate environments
@@ -237,6 +238,7 @@ export class App {
 
 
 ```
+
 </details>
 
 <details>
@@ -244,7 +246,7 @@ export class App {
 ```
 ng g i interfaces/clients
 ng g i interfaces/products
-ng g i interfaces/invoice   
+ng g i interfaces/invoice
 
 ```
 </details>
@@ -272,37 +274,39 @@ builder.Services.AddCors(opt => {
               policy.WithOrigins("https://localhost:4200/").WithHeaders().WithMethods();
           });
       });
-	  
-2. Activar CORS en la aplicación	  
+
+2. Activar CORS en la aplicación
 app.UseCors("myPolicy");
 ```
-</details>
 
+</details>
 
 <details>
 <summary>Ver Crear-servicios - components- Interfaces</summary>
 
 -![IntserCompt](Images/IntserCompt.png)
+
 ```
- E:\Angular\AngularInvoce> 
+ E:\Angular\AngularInvoce>
  --Crear Interfaces
 ng g i interfaces/products
---Crar servicios 
-ng g s services/clientsService 
-ng g s services/ProductService 
+--Crar servicios
+ng g s services/clientsService
+ng g s services/ProductService
 ng g s services/invocetService
 
 --Creo componente
 ng g c components/myToolBar
 ng g c components/clientAddEdit
-ng g c components/productAddEdit   
-ng g c components/productList   
+ng g c components/productAddEdit
+ng g c components/productList
 ng g c components/invoiceList
-ng g c components/invoiceAddEdit 
- 
- ```
+ng g c components/invoiceAddEdit
+
+```
+
 </details>
- 
+
 <details>
 <summary>Ver Crear reposotorio en GitHub</summary>
 
@@ -325,8 +329,11 @@ git commit -m "Initial commit - Angular Frontend"
 git branch -M main
 git push -u origin main
 
- 
- ```
- 
+
+git add README.md
+git commit -m "Update README"
+git push
+
+```
+
 </details>
- 
