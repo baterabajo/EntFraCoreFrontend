@@ -48,8 +48,8 @@ Eliminar empleado
 </details>
 <details>
 
-<summary>Ver comandos Angular </summary>
--Camandos node js
+<summary>Ver comandos Angular - node js</summary>
+-Comandos node js
 
 ```
 -ng version
@@ -91,10 +91,10 @@ ng g c components/invoiceAddEdit
 </details>
 
 <details>
-<summary>Ver comandos de instalación Packages</summary>
+<summary>Ver comandos de instalación Packages Angular</summary>
+-npm list --depth=0
 
-```npm list --depth=0
-
+```
 Angular\AngularInvoce
 ├── @angular/build@22.3.0
 ├── @angular/cdk@22.3.0
@@ -115,13 +115,11 @@ Angular\AngularInvoce
 └── typescript@6.0.3
 ```
 
-🔗 [Ver código Program.cs](/Images/package.json)
-
 </details>
 
 <details>
 
-<summary>Ver Comandos de node js Crear projecto Angular</summary>
+<summary>Ver Comandos node js - Crear projecto Angular</summary>
 
 ```
 -node -v
@@ -212,20 +210,8 @@ export class App {
   protected readonly title = signal('AngularInvoce');
 }
 
-
-
 ```
 
-</details>
-
-<details>
-<summary>Ver Comandos de node js Crear projecto Angular</summary>
-```
-ng g i interfaces/clients
-ng g i interfaces/products
-ng g i interfaces/invoice
-
-```
 </details>
 
 <details>
@@ -234,26 +220,27 @@ ng g i interfaces/invoice
 
 -https://github.com/baterabajo/EntFraCoreDbFirst/blob/main/EntFraCoreDbFirst/Program.cs
 
-| Método | Responsabilidad |
-|---|---|
-| `AddCors()` | Registra el servicio de configuración de CORS. |
-| `AddPolicy()` | Crea una política llamada `myPolicy`. |
-| `WithOrigins()` | Indica qué frontend puede acceder a la API. |
-| `AllowAnyHeader()` | Permite cualquier encabezado HTTP. |
+| Método             | Responsabilidad                                    |
+| ------------------ | -------------------------------------------------- |
+| `AddCors()`        | Registra el servicio de configuración de CORS.     |
+| `AddPolicy()`      | Crea una política llamada `myPolicy`.              |
+| `WithOrigins()`    | Indica qué frontend puede acceder a la API.        |
+| `AllowAnyHeader()` | Permite cualquier encabezado HTTP.                 |
 | `AllowAnyMethod()` | Permite métodos HTTP como GET, POST, PUT y DELETE. |
-| `UseCors()` | Activa la política de CORS en la aplicación. |
+| `UseCors()`        | Activa la política de CORS en la aplicación.       |
 
 configura CORS (Cross-Origin Resource Sharing) en tu ASP.NET Core Web API .NET 10 para permitir que Angular pueda consumir tus endpoints
 
 builder.Services.AddCors(opt => {
-          opt.AddPolicy("myPolicy", policy =>
-          {
-              policy.WithOrigins("https://localhost:4200/").WithHeaders().WithMethods();
-          });
-      });
+opt.AddPolicy("myPolicy", policy =>
+{
+policy.WithOrigins("https://localhost:4200/").WithHeaders().WithMethods();
+});
+});
 
 2. Activar CORS en la aplicación
-app.UseCors("myPolicy");
+   app.UseCors("myPolicy");
+
 ```
 
 </details>
@@ -264,9 +251,14 @@ app.UseCors("myPolicy");
 -![IntserCompt](/Images/IntserCompt.png)
 
 ```
- E:\Angular\AngularInvoce>
- --Crear Interfaces
+
+E:\Angular\AngularInvoce>
+--Crear Interfaces
+
+ng g i interfaces/clients
 ng g i interfaces/products
+ng g i interfaces/invoice
+
 --Crar servicios
 ng g s services/clientsService
 ng g s services/ProductService
@@ -281,13 +273,13 @@ ng g c components/invoiceList
 ng g c components/invoiceAddEdit
 
 ```
-
 </details>
 
 <details>
 <summary>Ver Crear reposotorio en GitHub</summary>
 
 ```
+
 git init
 git add README.md
 git commit -m "first commit"
@@ -299,13 +291,11 @@ git remote add origin https://github.com/baterabajo/EntFraCoreFrontend.git
 git branch -M main
 git push -u origin main
 
-
 git remote add origin https://github.com/baterabajo/EntFraCoreFrontend.git
 git add .
 git commit -m "Initial commit - Angular Frontend"
 git branch -M main
 git push -u origin main
-
 
 git add README.md
 git commit -m "Update README"
@@ -314,3 +304,4 @@ git push
 ```
 
 </details>
+```
