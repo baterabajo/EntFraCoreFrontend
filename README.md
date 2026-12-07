@@ -153,7 +153,7 @@ npm list @angular/material
 
 <details>
 
-<summary>Craer Entornos Desarrollo y Produccion angular.json - app.routes.ts- app.ts</summary>
+<summary>Crear Entornos Desarrollo y Produccion angular.json - app.routes.ts- app.ts</summary>
 
 -Genera la carpeta src/environments/ y configura las sustituciones de archivos en
 
