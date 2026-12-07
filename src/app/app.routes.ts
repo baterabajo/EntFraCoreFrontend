@@ -1,3 +1,11 @@
 import { Routes } from '@angular/router';
+import { ClientList } from './components/client-list/client-list';
+import { ProductList } from './components/product-list/product-list';
+import { InvoiceList } from './components/invoice-list/invoice-list';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+  { path: '', redirectTo: 'clients', pathMatch: 'full' },
+  { path: 'clients', component: ClientList },
+  { path: 'products', component: ProductList },
+  { path: 'invoices', component: InvoiceList },
+];
