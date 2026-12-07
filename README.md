@@ -121,29 +121,6 @@ Angular\AngularInvoce
 
 <details>
 
-<summary>Ver Desarrollo FrontEnd:</summary>
-
--![ClienComponet](/Images/ClienComponet.png)
-\-![ProductComponet](/Images/ProductComponet.png)
-\-![InvoiceComponet](/Images/InvoiceComponet.png)
-
-<summary>Ver Desarrollo FrontEnd:</summary>
-
--![ClienComponet](/Images/ClienComponet.png)
-\-![ProductComponet](/Images/ProductComponet.png)
-\-![InvoiceComponet](/Images/InvoiceComponet.png)
-
-| Elemento              | Responsabilidad                                                    |
-| --------------------- | ------------------------------------------------------------------ |
-| DTO                   | Transportar información entre el cliente y la API.                 |
-| JSON                  | Formato de intercambio de información entre Angular y .NET.        |
-| Entity Framework Core | Acceder, consultar, modificar y guardar datos en la base de datos. |
-| Entidad `TbInvoce`    | Representar la factura y su estructura en la base de datos.        |
-
-</details>
-
-<details>
-
 <summary>Ver Comandos de node js Crear projecto Angular</summary>
 
 ```
