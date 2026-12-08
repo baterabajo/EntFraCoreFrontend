@@ -303,9 +303,7 @@ git push
 
 </details>
 
-#· Manual de autenticación JWT
-
-## 1. Introducción
+## 1. ###· Manual de autenticación JWT
 
 JWT (JSON Web Token) es un mecanismo de autenticación que permite identificar a un usuario mediante un token firmado digitalmente.
 
@@ -624,7 +622,7 @@ public async Task<IActionResult> Login(
 </details>
 
 <details>
-<summary>## 9. Proteger InvoiceController</summary>
+<summary>9. Proteger InvoiceController</summary>
 
 
 
