@@ -830,7 +830,7 @@ Así no necesitamos agregar manualmente el token en cada servicio.
 </details>
 
 <details>
-<summary>Angular- 13. Registrar el interceptor en app.config.ts/summary>
+<summary>Angular- 13. Registrar el interceptor en app.config.ts</summary>
 
 
 
