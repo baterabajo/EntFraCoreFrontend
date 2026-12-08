@@ -1073,7 +1073,7 @@ Comprobamos:
 </details>
 
 <details>
-<summary>Angular- 20. Probar el acceso protegido/summary>
+<summary>Angular- 20. Probar el acceso protegido</summary>
 
 Cuando Angular consulta las facturas, el interceptor envía:
 
