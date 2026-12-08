@@ -952,7 +952,7 @@ export const routes: Routes = [
 </details>
 
 <details>
-<summary>Angular- 16. Implementar Logout/summary>
+<summary>Angular- 16. Implementar Logout</summary>
 
 En `AuthService` tenemos:
 
