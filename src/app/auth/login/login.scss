@@ -1,0 +1,29 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f3f6;
+}
+
+.login-card {
+  width: 350px;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+mat-card-header {
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.login-button {
+  height: 42px;
+  margin-top: 12px;
+  font-size: 15px;
+}
