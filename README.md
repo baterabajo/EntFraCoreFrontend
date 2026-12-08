@@ -300,10 +300,10 @@ git commit -m "Update README"
 git push
 
 ```
-
+x
 </details>
 
-## 1. ###· Manual de autenticación JWT
+## 1. Manual de autenticación JWT
 
 JWT (JSON Web Token) es un mecanismo de autenticación que permite identificar a un usuario mediante un token firmado digitalmente.
 
